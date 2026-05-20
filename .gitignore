@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Models / data / wandb (these can get huge — never commit them)
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+wandb/
+data/raw/
+
+# Mac/IDE
+.DS_Store
+.vscode/
+.idea/
