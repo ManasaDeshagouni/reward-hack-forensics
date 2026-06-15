@@ -25,4 +25,4 @@ This repo is a working implementation of that pipeline, with three concrete hack
 - `instances/` — three constructed hack scenarios
 - `results/` — plots and metrics
 
-More coming as the project develops.
+
