@@ -2,7 +2,7 @@
 
 An RL environment for diagnosing reward hacks in RLHF training runs.
 
-**Status:** 🚧 Under active development
+
 
 ## The Problem
 
